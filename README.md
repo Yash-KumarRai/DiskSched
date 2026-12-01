@@ -62,7 +62,7 @@ Input: 200 tracks, head at 53, direction right, queue `98 183 37 122 14 124 65 6
 
 Best algorithm for this queue: **SSTF** with 236 tracks of movement.
 
-<img width="1800" height="960" alt="head_movement" src="https://github.com/user-attachments/assets/703b295b-6c74-4189-b70e-5d274b28cc5b" />
+<img width="1800" height="960" alt="head_movement" src="https://github.com/user-attachments/assets/e9f79102-46c1-44b0-8ba8-4ceaa513a973" />
 
 ## Author
 
